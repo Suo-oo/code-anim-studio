@@ -28,7 +28,7 @@
    git clone https://github.com/Suo-oo/code-anim-studio ~/.claude/skills/code-anim-studio
    ```
    只想在某个工程里用：克隆到该工程的 `.claude/skills/code-anim-studio`。
-2. **Claude 网页版 / 桌面版 / Cowork**：从 [Releases](https://github.com/Suo-oo/code-anim-studio/releases/latest) 下载 `code-anim-studio.skill`（就是 zip 包），在「自定义 → 技能（Customize → Skills）」里点「+ → 创建技能 → 上传技能」上传，并确认开关已打开。需要先开启「代码执行和文件创建」。
+2. **Claude 网页版 / 桌面版 / Cowork**：下载整个仓库的压缩包 [main.zip](https://github.com/Suo-oo/code-anim-studio/archive/refs/heads/main.zip)，在「自定义 → 技能（Customize → Skills）」里点「+ → 创建技能 → 上传技能」上传这个 zip，并确认开关已打开。需要先开启「代码执行和文件创建」。
 3. **其他支持 `SKILL.md` 的 AI 工具**：把整个仓库放进它的 skills 目录即可。
 
 装好后对 AI 说“用 code-anim-studio 做一集动画”就会按这套流程走。
